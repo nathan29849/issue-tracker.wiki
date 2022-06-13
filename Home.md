@@ -1,8 +1,8 @@
 Welcome to the issue-tracker wiki!
 
-## [FE](https://github.com/nathan29849/issue-tracker/wiki/FE)
-
 ## [BE](https://github.com/nathan29849/issue-tracker/wiki/BE)
+
+## [FE](https://github.com/nathan29849/issue-tracker/wiki/FE)
 
 ## [공통](https://github.com/nathan29849/issue-tracker/wiki/공통)
 
